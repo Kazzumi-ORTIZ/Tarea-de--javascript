@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+        body {background-color: #f0f4f8; padding: 30px; max-width: 800px; margin: 0 auto;}
+        .tarjeta {background: white; padding: 25px; border-radius: 10px; box-shadow: 0 3px 8px rgba(0,0,0,0.1);}
+        h2 {color: #006970; margin-bottom: 20px; font-size: 22px;}
+        .resultado {background-color: #f1f3f4; padding: 12px 18px; border-radius: 6px; font-size: 17px;}
+        .volver {display: inline-block; margin-top: 20px; color: #006970; text-decoration: none; font-weight: bold;}
+    </style>
+</head>
+<body>
+    <div class="tarjeta">
+        <h2>3. Calcular el promedio de tres notas</h2>
+        <div class="resultado">
+            Las notas son 14, 16 y 18.<br>
+            El promedio es: 
+            <script>let p=(14+16+18)/3; document.write(p.toFixed(2));</script>
+        </div>
+        <a href="index.html" class="volver">← Volver al menú</a>
+    </div>
+</body>
+</html>
